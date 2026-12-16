@@ -20,4 +20,4 @@ Code inside fenced blocks follows GitHub's syntax colors, with red keywords.
 
 ## Install
 
-`code --install-extension github-red-0.1.0.vsix`, then **Preferences: Color Theme**.
+`code --install-extension warm-md-extension-0.1.0.vsix`, then **Preferences: Color Theme**.
