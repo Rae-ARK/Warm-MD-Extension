@@ -1,0 +1,17 @@
+{
+  "name": "github-red",
+  "displayName": "GitHub Red",
+  "description": "GitHub-style light and dark themes with red Markdown highlights: plain black/white prose, red headings, list markers, quotes and code.",
+  "version": "0.1.0",
+  "publisher": "your-publisher-id",
+  "license": "MIT",
+  "engines": { "vscode": "^1.60.0" },
+  "categories": ["Themes"],
+  "keywords": ["theme", "markdown", "github", "red", "light", "dark"],
+  "contributes": {
+    "themes": [
+      { "label": "GitHub Red Light", "uiTheme": "vs", "path": "./themes/github-red-light-color-theme.json" },
+      { "label": "GitHub Red Dark", "uiTheme": "vs-dark", "path": "./themes/github-red-dark-color-theme.json" }
+    ]
+  }
+}
