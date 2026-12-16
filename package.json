@@ -14,4 +14,8 @@
       { "label": "GitHub Red Dark", "uiTheme": "vs-dark", "path": "./themes/github-red-dark-color-theme.json" }
     ]
   }
+  "repository": { 
+    "type": "git", 
+    "url": "https://github.com/Rae-ARK/Warm-MD-Extension.git" 
+  }
 }
