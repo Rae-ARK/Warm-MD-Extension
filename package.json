@@ -1,9 +1,9 @@
 {
-  "name": "github-red",
-  "displayName": "GitHub Red",
+  "name": "warm md extension",
+  "displayName": "Warm MD Extension",
   "description": "GitHub-style light and dark themes with red Markdown highlights: plain black/white prose, red headings, list markers, quotes and code.",
   "version": "0.1.0",
-  "publisher": "your-publisher-id",
+  "publisher": "Rae-ARK",
   "license": "MIT",
   "engines": { "vscode": "^1.60.0" },
   "categories": ["Themes"],
